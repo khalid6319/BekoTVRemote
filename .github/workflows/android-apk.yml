@@ -25,7 +25,8 @@ jobs:
 
       - name: Set up Android SDK
         uses: - name: Set up Android SDK
-  uses: android-actions/setup-android@v4
+  uses:- name: Setup Android SDK
+  uses: android-actions/setup-android@v3
 
       - name: Build debug APK
         run: |
